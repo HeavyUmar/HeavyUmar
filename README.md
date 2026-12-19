@@ -68,7 +68,7 @@
 
 Have a project in mind? Let's talk.
 
-📧 **heavyumarfarooq2@gmail.com**
+📧 **heavyumarfarooq@gmail.com**
 🌐 **[umarcreates.netlify.app](https://umarcreates.netlify.app)**
 💬 **[LinkedIn](https://www.linkedin.com/in/umar-farooq-412371273)**
 
